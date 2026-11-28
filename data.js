@@ -6,7 +6,7 @@
    데이터는 항상 내년 12월까지 채워져 있어야 한다.
    ============================================================ */
 
-const LAST_UPDATED = '2026-11-28';
+const LAST_UPDATED = '2026-11-29';
 
 const CATS = {
   fashion:{label:'패션위크', color:'var(--c-fashion)'},
@@ -102,7 +102,7 @@ const EVENTS = [
 
   // ── 2027.05 ──
   {s:'2027-05-03', e:'2027-05-03', cat:'culture', title:'Met Gala 2027', place:'뉴욕 메트로폴리탄',
-   angle:'테마 "extraORDINARY: Fashion and the Poetics of the Everyday" — 당초 예정된 "John Galliano: Horizons"가 갈리아노의 과거 인종·반유대 발언 논란으로 8월 전면 취소된 뒤 11월 새 테마로 발표. 호스트·드레스코드는 추후 공개. 베스트 드레스 리캡은 연중 최고 화제성 — 당일 밤 실시간 대응.',
+   angle:'테마 "extraOrdinary: Fashion and the Poetics of the Everyday" — 당초 예정된 "John Galliano: Horizons"가 갈리아노의 과거 인종·반유대 발언 논란으로 8월 전면 취소된 뒤 11월 새 테마로 발표. 드레스코드 "화이트 티셔츠와 진" 공식 확정(일상복이 디자이너 손에서 특별해지는 컨셉) — 호스트는 아직 미공개. 베스트 드레스 리캡은 연중 최고 화제성 — 당일 밤 실시간 대응.',
    sales:'—'},
   {s:'2027-05-11', e:'2027-05-22', cat:'culture', title:'칸 영화제 (제80회)', place:'칸',
    angle:'제80회 기념 에디션 — 5/11~22 공식 확정. 레드카펫×하이주얼리(쇼파드)×리비에라 호텔. K-셀럽 참석 시 국내 화제성 폭발.',
