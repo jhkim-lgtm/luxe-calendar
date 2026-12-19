@@ -6,7 +6,7 @@
    데이터는 항상 내년 12월까지 채워져 있어야 한다.
    ============================================================ */
 
-const LAST_UPDATED = '2026-12-19';
+const LAST_UPDATED = '2026-12-20';
 
 const CATS = {
   fashion:{label:'패션위크', color:'var(--c-fashion)'},
@@ -163,8 +163,8 @@ const EVENTS = [
   {s:'2027-10-12', e:'2027-10-23', cat:'earn', title:'럭셔리 실적 슈퍼위크 Q3', place:'파리·제네바', approx:true,
    angle:'LVMH·에르메스·케링 3분기 실적 집중 구간 — 실적 해설 카드뉴스.',
    sales:'B2B 인지도 콘텐츠 — 영업 대화 소재.'},
-  {s:'2027-10-13', e:'2027-10-17', cat:'art', title:'Frieze London + Masters', place:'런던', approx:true,
-   angle:'런던 아트위크 — 프리즈 시리즈 연결 콘텐츠.',
+  {s:'2027-10-13', e:'2027-10-17', cat:'art', title:'Frieze London + Masters', place:'런던',
+   angle:'런던 아트위크 — 프리즈 시리즈 연결 콘텐츠. 공식 확정(frieze.com, 10/13~17).',
    sales:'—'},
   {s:'2027-10-20', e:'2027-10-24', cat:'art', title:'Art Basel Paris 2027', place:'파리 그랑팔레', approx:true,
    angle:'파리가 다시 럭셔리 중심이 되는 주간.',
